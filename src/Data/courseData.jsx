@@ -885,9 +885,9 @@ export const courses = [
         "বিটিইবি কারিকুলাম অনুযায়ী ৩ মাসের ইন্টার্নশিপ ও প্রফেশনাল সার্টিফিকেট",
     },
     action: {
-      type: "apply",
+      type: "enroll",
       label: "ইন্ডাস্ট্রিয়াল অ্যাটাচমেন্টে ভর্তি হন",
-      link: "https://docs.google.com/forms/d/e/your-attachment-form-id/viewform",
+      link: "https://eshikhon.com.bd/cart/?add-to-cart=4388023",
     },
     instructors: [
       {
@@ -1213,9 +1213,9 @@ export const courses = [
         "বিটিইবি কারিকুলাম অনুযায়ী ৩ মাসের ইন্টার্নশিপ ও প্রফেশনাল সার্টিফিকেট",
     },
     action: {
-      type: "apply",
+      type: "enroll",
       label: "ইন্ডাস্ট্রিয়াল অ্যাটাচমেন্টে ভর্তি হন",
-      link: "https://docs.google.com/forms/d/e/your-attachment-form-id/viewform",
+      link: "https://eshikhon.com.bd/cart/?add-to-cart=4388071",
     },
     curriculum: [
       {
@@ -1384,9 +1384,9 @@ export const courses = [
         "বিটিইবি কারিকুলাম অনুযায়ী ৩ মাসের ইন্টার্নশিপ ও প্রফেশনাল সার্টিফিকেট",
     },
     action: {
-      type: "apply",
+      type: "enroll",
       label: "ইন্ডাস্ট্রিয়াল অ্যাটাচমেন্টে ভর্তি হন",
-      link: "https://docs.google.com/forms/d/e/your-attachment-form-id/viewform",
+      link: "https://eshikhon.com.bd/cart/?add-to-cart=4388224",
     },
     instructors: [
       {
@@ -1562,9 +1562,9 @@ export const courses = [
         "বিটিইবি কারিকুলাম অনুযায়ী ৩ মাসের ইন্টার্নশিপ ও প্রফেশনাল সার্টিফিকেট",
     },
     action: {
-      type: "apply",
+      type: "enroll",
       label: "ইন্ডাস্ট্রিয়াল অ্যাটাচমেন্টে ভর্তি হন",
-      link: "https://docs.google.com/forms/d/e/your-attachment-form-id/viewform",
+      link: "https://eshikhon.com.bd/cart/?add-to-cart=4383707",
     },
     instructors: [
       {
@@ -1798,7 +1798,7 @@ export const courses = [
         "বিটিইবি কারিকুলাম অনুযায়ী ৩ মাসের ইন্টার্নশিপ ও প্রফেশনাল সার্টিফিকেট",
     },
     action: {
-      type: "apply",
+      type: "enroll",
       label: "ইন্ডাস্ট্রিয়াল অ্যাটাচমেন্টে ভর্তি হন",
       link: "https://docs.google.com/forms/d/e/your-attachment-form-id/viewform",
     },

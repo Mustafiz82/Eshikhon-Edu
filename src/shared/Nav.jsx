@@ -17,7 +17,7 @@ export default function Navbar() {
                 width={180}
                 height={64}
                 priority
-                className="h-16 w-auto object-contain"
+                className="h-12 w-auto object-contain"
               />
             </Link>
           </div>
@@ -27,6 +27,9 @@ export default function Navbar() {
             dropdowns={navDropdowns}
             staticLinks={staticNavLinks}
           />
+
+
+          
         </div>
       </div>
     </header>

@@ -1,3 +1,4 @@
+import Image from "next/image";
 import Link from "next/link";
 import {
   FaFacebook,
@@ -58,7 +59,7 @@ export default function Footer() {
           {/* Column 1: Brand & Gov Info (3 Cols) */}
           <div className="lg:col-span-3 space-y-4">
             <Link href="/" className="inline-flex items-center gap-2 group">
-              <div className="p-2 rounded-lg bg-white/10 text-[#f06424] group-hover:scale-105 transition-transform duration-200">
+              {/* <div className="p-2 rounded-lg bg-white/10 text-[#f06424] group-hover:scale-105 transition-transform duration-200">
                 <svg
                   className="w-6 h-6"
                   viewBox="0 0 24 24"
@@ -71,10 +72,17 @@ export default function Footer() {
                   <path d="M22 10v6M2 10l10-5 10 5-10 5z" />
                   <path d="M6 12v5c3 3 9 3 12 0v-5" />
                 </svg>
-              </div>
-              <span className="text-2xl font-bold tracking-tight text-white">
-                ইশিখন<span className="text-[#f06424]">.কম</span>
-              </span>
+              </div> */}
+              <Link href="/" className="inline-block">
+                <Image
+                  src="/logo.png"
+                  alt="Logo"
+                  width={180}
+                  height={64}
+                  priority
+                  className="h-12 bg-white p-1 w-auto object-contain"
+                />
+              </Link>
             </Link>
             <p className="text-xs text-teal-100/70 leading-relaxed">
               গণপ্রজাতন্ত্রী বাংলাদেশ সরকার অনুমোদিত স্কিলস ইনিশিয়েটিভ ও NSDA

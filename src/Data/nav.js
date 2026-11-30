@@ -73,13 +73,17 @@ export const navDropdowns = [
         title: 'Industrial Attachment in Web Design and Development', 
         href: '/programs/industrial-attachment-training/industrial-attachment-in-web-design-and-development' 
       },
+      // { 
+      //   title: 'Industrial Attachment in AutoCAD', 
+      //   href: '/programs/industrial-attachment-training/industrial-attachment-in-autocad' 
+      // },
       { 
-        title: 'Industrial Attachment in AutoCAD', 
-        href: '/programs/industrial-attachment-training/industrial-attachment-in-autocad' 
+        title: 'Industrial Attachment in Mern Stack Development', 
+        href: '/programs/industrial-attachment-training/industrial-attachment-in-mern-stack-development' 
       },
       { 
-        title: 'Industrial Attachment in UI/UX Design', 
-        href: '/programs/industrial-attachment-training/industrial-attachment-in-ui-ux-design' 
+        title: 'Industrial Attachment in CCNA Networking', 
+        href: '/programs/industrial-attachment-training/industrial-attachment-in-ccna-networking' 
       },
     ],
   },

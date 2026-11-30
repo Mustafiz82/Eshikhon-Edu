@@ -406,6 +406,7 @@ export default function CourseDetailTemplate({ course }) {
                 ) : (
                   <a
                     href={course.action?.link || "#"}
+                    target="_blank"
                     className="w-full flex items-center justify-center gap-2 py-3.5 px-4 rounded-xl font-bold text-white bg-gradient-to-r from-orange-500 via-orange-600 to-amber-500 hover:from-orange-600 hover:to-amber-600 shadow-lg shadow-orange-500/25 transition-[background-color,box-shadow] duration-200 cursor-pointer text-center text-sm sm:text-base"
                   >
                     <HiOutlineCreditCard className="text-lg" aria-hidden="true" />

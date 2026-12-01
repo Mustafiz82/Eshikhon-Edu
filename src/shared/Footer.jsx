@@ -308,7 +308,7 @@ export default function Footer() {
                     rel="noopener noreferrer"
                     className="text-white font-semibold hover:text-[#f06424] transition-colors"
                   >
-                    +8801948858258
+                    +8801334952282
                   </a>
                 </div>
               </div>

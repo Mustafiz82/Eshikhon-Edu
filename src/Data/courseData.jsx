@@ -1945,7 +1945,7 @@ export const courses = [
         "Diploma ও Polytechnic শিক্ষার্থীদের জন্য eShikhon-এ MERN Stack Development Industrial Attachment। হাতে-কলমে React, Next.js, Node.js, Express.js, MongoDB ও AI Tools দিয়ে ১৫টি প্রজেক্ট ও একটি সম্পূর্ণ E-Commerce Application তৈরির সুযোগ।",
     },
     thumbnail: {
-      src: "/Industrial Attachment/Industrial-Attachment-in-mern-stack.png",
+      src: "/Industrial Attachment/MERN-Stack-Development-for-Industrial-Attachment.webp",
       alt: "মার্ন স্ট্যাক ডেভেলপমেন্ট ফর ইন্ডাস্ট্রিয়াল অ্যাটাচমেন্ট",
     },
     rating: 4.8, // পেজে উল্লেখ নেই — অনুগ্রহ করে নিশ্চিত করুন
@@ -2183,7 +2183,7 @@ export const courses = [
       "Diploma ও Polytechnic শিক্ষার্থীদের জন্য eShikhon-এ ৩ মাসের CCNA Networking Industrial Attachment। হাতে-কলমে Cisco Configuration, Routing, Switching, Network Security, Automation এবং Complete Office Network Design শেখার সুযোগ।",
   },
   thumbnail: {
-    src: "/Industrial Attachment/Industrial-Attachment-in-ccna-networking.png",
+    src: "/Industrial Attachment/CCNA-Networking-for-Industrial-Attachment.webp",
     alt: "সিসিএনএ নেটওয়ার্কিং ফর ইন্ডাস্ট্রিয়াল অ্যাটাচমেন্ট",
   },
   rating: 4.8,

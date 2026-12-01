@@ -16,7 +16,6 @@ export default function Home() {
       <Partners />
       <SuccessStories />
       <BentoGallery />
-      
     </div>
   );
 }
